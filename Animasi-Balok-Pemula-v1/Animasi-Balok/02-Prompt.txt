@@ -1,0 +1,19 @@
+01   /   CHATGPT • Buat versiku sendiri
+
+Baca SKILL.md yang aku lampirkan atau tempel di bawah. Kalau ada file pendukung yang tidak bisa kamu baca, sebutkan namanya. Jelaskan alurnya dalam bahasa sederhana. Tanya aku satu per satu tentang tokoh, lokasi, dan satu kalimat narasi. Setelah aku menjawab, buat SKILL.md versiku dengan nama baru, daftar ciri tokoh, serta tabel waktu, narasi dan aksi untuk satu klip 6 detik. Jelaskan bagian skrip yang perlu diubah. Tampilkan isi file agar bisa kusimpan.
+
+02   /   CODEX • Buat klip kopi pertamaku
+
+Baca kalila-animasi/SKILL.md dan kalila-animasi/references/Mulai.md. Periksa isi skrip sebelum menjalankannya. Salin kalila-animasi/scripts ke folder proyek baru dan kerjakan hanya di situ. Cek Blender, Python 3 dan FFmpeg dengan libx264. Kalau ada yang kurang, pandu aku memasangnya sesuai sistem operasiku. Jalankan produksi.py dengan argumen video. Periksa bahwa hasil Kopi.mp4 bisa diputar selama sekitar 6,6 detik. Berikan tautan ke hasilnya. Jangan jalankan mode film.
+
+03   /   CODEX • Ubah satu detail
+
+Di salinan baru dari proyek latihan, ganti warna latar krem di mode video menjadi biru muda 0xBDDFF2. Pertahankan kamera, wajah dan gerakan. Jalankan mode video lalu tunjukkan file awal dan hasil baru secara terpisah.
+
+04   /   CHATGPT • Latihan cerita seperti Resign
+
+Narasi latihanku berbunyi “Aku baru aja resign. Untuk yang kedua kalinya.” Buat storyboard enam detik. Mulai dengan tatapan ke kamera. Sisipkan jeda singkat. Saat kata “kedua” terdengar, tokoh mengangkat dua jari. Buat tabel waktu, ucapan, gerak mata, tangan, dan kamera. Tandai bagian yang harus dicocokkan lagi setelah suaraku direkam.
+
+05   /   CODEX • Dari latihan ke cerita sendiri
+
+Gunakan salinan proyek, acuan karakter, storyboard dan rekamanku. Ukur durasi audio. Cocokkan gerakan dengan kata kunci dan buat satu adegan uji terlebih dahulu. Sesuaikan model, latar dan waktu untuk ceritaku. Jangan gunakan dialog Kalila untuk narasi baru. Bila perlu aset tambahan, sebutkan yang kurang. Periksa hasil MP4 vertikal dan beri tahu apa saja yang belum selesai.

@@ -1,0 +1,10 @@
+ANIMASI BALOK    /    Paket pemula 1.0
+
+Ekstrak seluruh ZIP dulu. Buka 01-Panduan.html di browser untuk panduan lengkap, atau ikuti langkah singkat ini.
+
+1. Di HP, putar Contoh/Minum-Kopi.mp4. Kamu bisa mulai merancang cerita di ChatGPT dengan prompt pertama di 02-Prompt.txt. Salin isi kalila-animasi/SKILL.md bila lampiran tidak terbaca.
+2. Di komputer, buka Contoh/Latihan-Kopi.blend dengan Blender. Klik tombol segitiga di bawah untuk memutar. Amati frame 1, 33 dan 65.
+3. Untuk membuat MP4 sendiri, buka folder Animasi-Balok di Codex. Salin prompt kedua dari 02-Prompt.txt. Kerjakan di salinan baru agar hasil lama tidak tertimpa.
+4. Setelah berhasil, coba ganti satu hal dengan prompt ketiga. Bandingkan dengan hasil awal.
+
+Aplikasi tidak disertakan. Paket berisi contoh Kalila dan latihan menyusun adegan seperti Resign. Tidak ada rekaman VO, video lengkap Resign, atau foto pribadi. Panduan mengasumsikan kamu memakai komputer untuk proses render. Contoh dibuat di macOS dengan Blender 5.3.1.

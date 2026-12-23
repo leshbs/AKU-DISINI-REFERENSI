@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Trebuchet MS,60,&H00EBF8FF,&H00FFFFFF,&H00171D20,&H60090F12,-1,0,0,0,100,100,0,0,1,4,3,2,45,45,360,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.02,Main,,0,0,0,,{\fad(60,70)}Guys, kalian harus tahu\Ntempat nongkrong ini.
+Dialogue: 0,0:00:02.52,0:00:04.36,Main,,0,0,0,,{\fad(60,70)}Tersembunyi di\NCigadung, Bandung,
+Dialogue: 0,0:00:04.36,0:00:06.44,Main,,0,0,0,,{\fad(60,70)}dan suasananya tuh kayak\Nbukan di tengah kota.
+Dialogue: 0,0:00:07.22,0:00:08.91,Main,,0,0,0,,{\fad(60,70)}Dari depan, kalian\Nbakal disambut
+Dialogue: 0,0:00:08.91,0:00:10.92,Main,,0,0,0,,{\fad(60,70)}gerbang tanaman rambat\Nyang cantik banget.
+Dialogue: 0,0:00:11.64,0:00:13.70,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Ada papan biru bertuliskan\N“Step Right In”.
+Dialogue: 0,0:00:14.22,0:00:17.32,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Dan jujur, aku langsung\Npenasaran, ada apa di dalam sini?
+Dialogue: 0,0:00:18.24,0:00:20.26,Main,,0,0,0,,{\fad(60,70)}Begitu masuk, adem banget.
+Dialogue: 0,0:00:20.88,0:00:22.46,Main,,0,0,0,,{\fad(60,70)}Pohon-pohon gede\Ndi mana-mana,
+Dialogue: 0,0:00:22.48,0:00:24.30,Main,,0,0,0,,{\fad(60,70)}lampu gantung yang bikin\Nsuasananya hangat,
+Dialogue: 0,0:00:24.54,0:00:26.70,Main,,0,0,0,,{\fad(60,70)}dan kursi-kursi merah\Nbiru yang lucu.
+Dialogue: 0,0:00:26.76,0:00:29.34,Main,,0,0,0,,{\fad(60,70)}Estetik parah, dan gak\Nperlu pakai filter.
+Dialogue: 0,0:00:30.10,0:00:32.60,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Namanya Kalila\NBake & Grounds.
+Dialogue: 0,0:00:32.66,0:00:35.04,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Tempat pesannya ada di\Nkios kecil beratap biru
+Dialogue: 0,0:00:35.04,0:00:37.02,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}dengan etalase kayu\Nyang penuh roti.
+Dialogue: 0,0:00:37.54,0:00:40.34,Main,,0,0,0,,{\fad(60,70)}Kelihatannya menggoda banget,\Nsusah buat gak ikut pesen.
+Dialogue: 0,0:00:40.96,0:00:42.42,Main,,0,0,0,,{\fad(60,70)}Aku sendiri pesen\Nkopi susu dingin.
+Dialogue: 0,0:00:42.86,0:00:44.86,Main,,0,0,0,,{\fad(60,70)}Rasanya pas, gak ribet,
+Dialogue: 0,0:00:44.88,0:00:46.82,Main,,0,0,0,,{\fad(60,70)}dan cocok banget buat\Nnemenin ngobrol berjam-jam.
+Dialogue: 0,0:00:47.60,0:00:50.86,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Terus tempatnya tuh luas banget,\Nbanyak spot buat dijelajahi.
+Dialogue: 0,0:00:51.46,0:00:54.58,Main,,0,0,0,,{\fad(60,70)}Ada area kursi camping di bawah\Nakar-akar yang menjuntai.
+Dialogue: 0,0:00:54.62,0:00:56.00,Main,,0,0,0,,{\fad(60,70)}Rasanya kayak nongkrong\Ndi tengah hutan.
+Dialogue: 0,0:00:56.00,0:00:59.30,Main,,0,0,0,,{\fad(60,70)}Ada juga bangunan kayu\Nsegitiga yang tinggi dan lega.
+Dialogue: 0,0:00:59.30,0:01:01.22,Main,,0,0,0,,{\fad(60,70)}Cocok buat kalian yang\Ndatang berame-rame.
+Dialogue: 0,0:01:01.82,0:01:04.48,Main,,0,0,0,,{\fad(60,70)}Buat yang suka foto-foto,\Nada photo booth juga.
+Dialogue: 0,0:01:04.48,0:01:06.94,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Ada area piknik buat yang\Nmau santai di rumput.
+Dialogue: 0,0:01:06.94,0:01:10.28,Main,,0,0,0,,{\fad(60,70)}Dan yang paling penting,\Nada musala sama toilet.
+Dialogue: 0,0:01:10.28,0:01:12.72,Main,,0,0,0,,{\fad(60,70)}Jadi nongkrongnya\Nbisa lama dan tenang.
+Dialogue: 0,0:01:13.52,0:01:16.14,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Aku ke sini bareng empat\Ntemenku, dan kita betah banget.
+Dialogue: 0,0:01:16.14,0:01:19.40,Main,,0,0,0,,{\fad(60,70)}Ngobrol ngalor-ngidul,\Nketawa, sampai lupa waktu.
+Dialogue: 0,0:01:19.40,0:01:20.86,Main,,0,0,0,,{\fad(60,70)}Gak kerasa, udah sore aja.
+Dialogue: 0,0:01:21.56,0:01:25.08,Main,,0,0,0,,{\fad(60,70)}Kalau kamu lagi cari tempat\Nngopi yang adem, estetik,
+Dialogue: 0,0:01:25.08,0:01:26.98,Main,,0,0,0,,{\fad(60,70)}dan cocok buat bawa teman,
+Dialogue: 0,0:01:27.06,0:01:27.98,Main,,0,0,0,,{\fad(60,70)}simpan video ini.
+Dialogue: 0,0:01:28.24,0:01:29.36,Main,,0,0,0,,{\fad(60,70)}Terus ajak mereka ke sini.
+Dialogue: 0,0:01:29.86,0:01:32.44,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Kalila Bake & Grounds\Ndi Cigadung, Bandung.
+Dialogue: 0,0:01:32.90,0:01:33.82,Main,,0,0,0,,{\fad(60,70)}{\an8\pos(540,185)}Sampai ketemu di sana.
